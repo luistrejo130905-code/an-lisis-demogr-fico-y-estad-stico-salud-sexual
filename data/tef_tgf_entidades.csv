@@ -1,0 +1,257 @@
+Clave,Entidad_federativa,Grupo_de_edad,Tasa,Entidad
+1,Aguascalientes,15 a 19,54.7802793972978,Aguascalientes
+1,Aguascalientes,20 a 24,96.8575351384153,Aguascalientes
+1,Aguascalientes,25 a 29,91.4116177207734,Aguascalientes
+1,Aguascalientes,30 a 34,80.0052116988553,Aguascalientes
+1,Aguascalientes,35 a 39,40.2162493472275,Aguascalientes
+1,Aguascalientes,40 a 44,10.4795825947802,Aguascalientes
+1,Aguascalientes,45 a 49,0.864954264724167,Aguascalientes
+1,Aguascalientes,TGF,1.87307715081037,Aguascalientes
+2,Baja California,15 a 19,47.7150796568548,Baja California
+2,Baja California,20 a 24,83.7704319017059,Baja California
+2,Baja California,25 a 29,68.9589572410189,Baja California
+2,Baja California,30 a 34,59.7622343743733,Baja California
+2,Baja California,35 a 39,30.0186042931884,Baja California
+2,Baja California,40 a 44,10.3984345672803,Baja California
+2,Baja California,45 a 49,0,Baja California
+2,Baja California,TGF,1.50311871017211,Baja California
+3,Baja California Sur,15 a 19,39.4241473417736,Baja California Sur
+3,Baja California Sur,20 a 24,84.8916914676627,Baja California Sur
+3,Baja California Sur,25 a 29,81.5105739613677,Baja California Sur
+3,Baja California Sur,30 a 34,55.6191505689134,Baja California Sur
+3,Baja California Sur,35 a 39,33.742352943945,Baja California Sur
+3,Baja California Sur,40 a 44,6.45612867096245,Baja California Sur
+3,Baja California Sur,45 a 49,0.460647286211675,Baja California Sur
+3,Baja California Sur,TGF,1.51052346120418,Baja California Sur
+4,Campeche,15 a 19,52.3099509489836,Campeche
+4,Campeche,20 a 24,88.4056866168447,Campeche
+4,Campeche,25 a 29,81.122500256732,Campeche
+4,Campeche,30 a 34,70.0636154777795,Campeche
+4,Campeche,35 a 39,36.4943097737384,Campeche
+4,Campeche,40 a 44,7.41323990745198,Campeche
+4,Campeche,45 a 49,0,Campeche
+4,Campeche,TGF,1.67904651490765,Campeche
+5,Coahuila,15 a 19,59.7292400404227,Coahuila
+5,Coahuila,20 a 24,95.4634664647605,Coahuila
+5,Coahuila,25 a 29,106.065637029101,Coahuila
+5,Coahuila,30 a 34,59.056105938457,Coahuila
+5,Coahuila,35 a 39,39.9562610919814,Coahuila
+5,Coahuila,40 a 44,9.34169398003223,Coahuila
+5,Coahuila,45 a 49,1.4021639007476,Coahuila
+5,Coahuila,TGF,1.85507284222751,Coahuila
+6,Colima,15 a 19,47.5502977942829,Colima
+6,Colima,20 a 24,88.8877224042204,Colima
+6,Colima,25 a 29,90.8841214138417,Colima
+6,Colima,30 a 34,52.7134104713287,Colima
+6,Colima,35 a 39,34.0058526829699,Colima
+6,Colima,40 a 44,13.2031572088692,Colima
+6,Colima,45 a 49,0,Colima
+6,Colima,TGF,1.63622280987756,Colima
+7,Chiapas,15 a 19,78.5762484436406,Chiapas
+7,Chiapas,20 a 24,138.773268223451,Chiapas
+7,Chiapas,25 a 29,95.2666745068543,Chiapas
+7,Chiapas,30 a 34,89.9847747664778,Chiapas
+7,Chiapas,35 a 39,50.3559769408849,Chiapas
+7,Chiapas,40 a 44,11.9194962250063,Chiapas
+7,Chiapas,45 a 49,0.618000323902729,Chiapas
+7,Chiapas,TGF,2.32747219715109,Chiapas
+8,Chihuahua,15 a 19,46.1838546077857,Chihuahua
+8,Chihuahua,20 a 24,92.1440790417383,Chihuahua
+8,Chihuahua,25 a 29,89.5655116023691,Chihuahua
+8,Chihuahua,30 a 34,71.0573321754755,Chihuahua
+8,Chihuahua,35 a 39,31.1114707388691,Chihuahua
+8,Chihuahua,40 a 44,8.55652320383751,Chihuahua
+8,Chihuahua,45 a 49,0,Chihuahua
+8,Chihuahua,TGF,1.69309385685038,Chihuahua
+9,Ciudad de México,15 a 19,19.2042699989762,Ciudad de México
+9,Ciudad de México,20 a 24,44.1079083590363,Ciudad de México
+9,Ciudad de México,25 a 29,58.5678648307668,Ciudad de México
+9,Ciudad de México,30 a 34,48.3095482387405,Ciudad de México
+9,Ciudad de México,35 a 39,19.4096850720506,Ciudad de México
+9,Ciudad de México,40 a 44,7.85489923089712,Ciudad de México
+9,Ciudad de México,45 a 49,0.457249281335655,Ciudad de México
+9,Ciudad de México,TGF,0.989557125059016,Ciudad de México
+10,Durango,15 a 19,71.5403859092348,Durango
+10,Durango,20 a 24,117.048019762176,Durango
+10,Durango,25 a 29,91.045692422448,Durango
+10,Durango,30 a 34,76.1442799401353,Durango
+10,Durango,35 a 39,36.7676039999026,Durango
+10,Durango,40 a 44,5.77639915564605,Durango
+10,Durango,45 a 49,1.33507576946127,Durango
+10,Durango,TGF,1.99828728479502,Durango
+11,Guanajuato,15 a 19,53.5241114021812,Guanajuato
+11,Guanajuato,20 a 24,100.418603129218,Guanajuato
+11,Guanajuato,25 a 29,95.727920640263,Guanajuato
+11,Guanajuato,30 a 34,65.1509537908394,Guanajuato
+11,Guanajuato,35 a 39,34.872316009127,Guanajuato
+11,Guanajuato,40 a 44,6.46283664370638,Guanajuato
+11,Guanajuato,45 a 49,0,Guanajuato
+11,Guanajuato,TGF,1.78078370807667,Guanajuato
+12,Guerrero,15 a 19,82.0827673892455,Guerrero
+12,Guerrero,20 a 24,120.692917556443,Guerrero
+12,Guerrero,25 a 29,116.135263201409,Guerrero
+12,Guerrero,30 a 34,88.8297448683961,Guerrero
+12,Guerrero,35 a 39,41.8053024418105,Guerrero
+12,Guerrero,40 a 44,16.7556252804141,Guerrero
+12,Guerrero,45 a 49,0.546181143835424,Guerrero
+12,Guerrero,TGF,2.33423900940777,Guerrero
+13,Hidalgo,15 a 19,51.1872488604066,Hidalgo
+13,Hidalgo,20 a 24,94.7737083665005,Hidalgo
+13,Hidalgo,25 a 29,87.8046077312818,Hidalgo
+13,Hidalgo,30 a 34,56.2621015549699,Hidalgo
+13,Hidalgo,35 a 39,35.2312565778317,Hidalgo
+13,Hidalgo,40 a 44,3.44782122127211,Hidalgo
+13,Hidalgo,45 a 49,1.49742629854937,Hidalgo
+13,Hidalgo,TGF,1.65102085305406,Hidalgo
+14,Jalisco,15 a 19,43.6759785827413,Jalisco
+14,Jalisco,20 a 24,100.502161807782,Jalisco
+14,Jalisco,25 a 29,103.677460801812,Jalisco
+14,Jalisco,30 a 34,71.6911814034321,Jalisco
+14,Jalisco,35 a 39,43.4481917061246,Jalisco
+14,Jalisco,40 a 44,13.6700210214337,Jalisco
+14,Jalisco,45 a 49,1.20028268195984,Jalisco
+14,Jalisco,TGF,1.88932639002643,Jalisco
+15,México,15 a 19,42.5306833335408,Estado de México
+15,México,20 a 24,90.8262798689361,Estado de México
+15,México,25 a 29,72.178924303706,Estado de México
+15,México,30 a 34,48.5241474022276,Estado de México
+15,México,35 a 39,24.5497267041085,Estado de México
+15,México,40 a 44,10.4494029200625,Estado de México
+15,México,45 a 49,0,Estado de México
+15,México,TGF,1.44529582266291,Estado de México
+16,Michoacán,15 a 19,68.4819585359471,Michoacán
+16,Michoacán,20 a 24,111.040758838284,Michoacán
+16,Michoacán,25 a 29,106.808782187978,Michoacán
+16,Michoacán,30 a 34,80.4127442675332,Michoacán
+16,Michoacán,35 a 39,41.0778661156884,Michoacán
+16,Michoacán,40 a 44,13.6768680281593,Michoacán
+16,Michoacán,45 a 49,2.07370246974242,Michoacán
+16,Michoacán,TGF,2.11786340221666,Michoacán
+17,Morelos,15 a 19,47.0558868591217,Morelos
+17,Morelos,20 a 24,83.6567388582149,Morelos
+17,Morelos,25 a 29,96.7366341623795,Morelos
+17,Morelos,30 a 34,58.0870329136464,Morelos
+17,Morelos,35 a 39,28.5902540096188,Morelos
+17,Morelos,40 a 44,8.17273486483028,Morelos
+17,Morelos,45 a 49,0,Morelos
+17,Morelos,TGF,1.61149640833906,Morelos
+18,Nayarit,15 a 19,56.1962531101618,Nayarit
+18,Nayarit,20 a 24,105.690647442343,Nayarit
+18,Nayarit,25 a 29,110.047391381476,Nayarit
+18,Nayarit,30 a 34,72.073679149543,Nayarit
+18,Nayarit,35 a 39,31.7962088786358,Nayarit
+18,Nayarit,40 a 44,12.8903643387843,Nayarit
+18,Nayarit,45 a 49,0.520710690473124,Nayarit
+18,Nayarit,TGF,1.94607627495708,Nayarit
+19,Nuevo León,15 a 19,50.805079839337,Nuevo León
+19,Nuevo León,20 a 24,80.307500761807,Nuevo León
+19,Nuevo León,25 a 29,80.0469105349672,Nuevo León
+19,Nuevo León,30 a 34,67.3087874995311,Nuevo León
+19,Nuevo León,35 a 39,31.0549291168399,Nuevo León
+19,Nuevo León,40 a 44,7.87898309976222,Nuevo León
+19,Nuevo León,45 a 49,1.44083037564612,Nuevo León
+19,Nuevo León,TGF,1.59421510613945,Nuevo León
+20,Oaxaca,15 a 19,63.9579541720207,Oaxaca
+20,Oaxaca,20 a 24,108.256841759223,Oaxaca
+20,Oaxaca,25 a 29,95.0329315708151,Oaxaca
+20,Oaxaca,30 a 34,75.6232422140787,Oaxaca
+20,Oaxaca,35 a 39,41.61902965281,Oaxaca
+20,Oaxaca,40 a 44,8.9261904639183,Oaxaca
+20,Oaxaca,45 a 49,0.359776597219672,Oaxaca
+20,Oaxaca,TGF,1.96887983215042,Oaxaca
+21,Puebla,15 a 19,59.6050327893334,Puebla
+21,Puebla,20 a 24,104.668805141714,Puebla
+21,Puebla,25 a 29,96.616512024455,Puebla
+21,Puebla,30 a 34,75.4350652741896,Puebla
+21,Puebla,35 a 39,40.6008179817025,Puebla
+21,Puebla,40 a 44,8.28415859575806,Puebla
+21,Puebla,45 a 49,2.97744515402745,Puebla
+21,Puebla,TGF,1.9409391848059,Puebla
+22,Querétaro,15 a 19,39.4333161851027,Querétaro
+22,Querétaro,20 a 24,74.6996517550993,Querétaro
+22,Querétaro,25 a 29,88.3921161917564,Querétaro
+22,Querétaro,30 a 34,69.0339615095485,Querétaro
+22,Querétaro,35 a 39,38.7381890371876,Querétaro
+22,Querétaro,40 a 44,6.88897645657937,Querétaro
+22,Querétaro,45 a 49,0.459052023163506,Querétaro
+22,Querétaro,TGF,1.58822631579219,Querétaro
+23,Quintana Roo,15 a 19,39.0690055286329,Quintana Roo
+23,Quintana Roo,20 a 24,84.0171706659495,Quintana Roo
+23,Quintana Roo,25 a 29,71.7375439564228,Quintana Roo
+23,Quintana Roo,30 a 34,65.8460165805768,Quintana Roo
+23,Quintana Roo,35 a 39,25.4291322907819,Quintana Roo
+23,Quintana Roo,40 a 44,8.0115551440561,Quintana Roo
+23,Quintana Roo,45 a 49,1.40099829016678,Quintana Roo
+23,Quintana Roo,TGF,1.47755711228293,Quintana Roo
+24,San Luis Potosí,15 a 19,45.6155714752353,San Luis Potosí
+24,San Luis Potosí,20 a 24,85.2106894707094,San Luis Potosí
+24,San Luis Potosí,25 a 29,123.166330745774,San Luis Potosí
+24,San Luis Potosí,30 a 34,76.7691495715891,San Luis Potosí
+24,San Luis Potosí,35 a 39,41.719228293163,San Luis Potosí
+24,San Luis Potosí,40 a 44,11.352115284949,San Luis Potosí
+24,San Luis Potosí,45 a 49,0.532521394830157,San Luis Potosí
+24,San Luis Potosí,TGF,1.92182803118125,San Luis Potosí
+25,Sinaloa,15 a 19,48.5508951684437,Sinaloa
+25,Sinaloa,20 a 24,88.0769048131899,Sinaloa
+25,Sinaloa,25 a 29,87.7499279797318,Sinaloa
+25,Sinaloa,30 a 34,72.2047982947263,Sinaloa
+25,Sinaloa,35 a 39,32.7723160331645,Sinaloa
+25,Sinaloa,40 a 44,12.2636992252099,Sinaloa
+25,Sinaloa,45 a 49,1.02561636098576,Sinaloa
+25,Sinaloa,TGF,1.71322078937726,Sinaloa
+26,Sonora,15 a 19,47.6694644881468,Sonora
+26,Sonora,20 a 24,98.932984674184,Sonora
+26,Sonora,25 a 29,89.2470159711557,Sonora
+26,Sonora,30 a 34,66.1903668104822,Sonora
+26,Sonora,35 a 39,27.4919095801805,Sonora
+26,Sonora,40 a 44,10.0263748198505,Sonora
+26,Sonora,45 a 49,2.50390879604389,Sonora
+26,Sonora,TGF,1.71031012570022,Sonora
+27,Tabasco,15 a 19,55.5627474173853,Tabasco
+27,Tabasco,20 a 24,105.324611574766,Tabasco
+27,Tabasco,25 a 29,87.6946177691774,Tabasco
+27,Tabasco,30 a 34,61.1200560389827,Tabasco
+27,Tabasco,35 a 39,31.5856613143157,Tabasco
+27,Tabasco,40 a 44,10.4122375469197,Tabasco
+27,Tabasco,45 a 49,2.70408390058733,Tabasco
+27,Tabasco,TGF,1.77202007781067,Tabasco
+28,Tamaulipas,15 a 19,50.160442527262,Tamaulipas
+28,Tamaulipas,20 a 24,94.4482738468361,Tamaulipas
+28,Tamaulipas,25 a 29,102.700769021428,Tamaulipas
+28,Tamaulipas,30 a 34,65.4306123080673,Tamaulipas
+28,Tamaulipas,35 a 39,31.3335544058752,Tamaulipas
+28,Tamaulipas,40 a 44,8.59290058376376,Tamaulipas
+28,Tamaulipas,45 a 49,0,Tamaulipas
+28,Tamaulipas,TGF,1.76333276346616,Tamaulipas
+29,Tlaxcala,15 a 19,58.1121594674202,Tlaxcala
+29,Tlaxcala,20 a 24,97.0029630421138,Tlaxcala
+29,Tlaxcala,25 a 29,92.2034283809671,Tlaxcala
+29,Tlaxcala,30 a 34,63.7435710946023,Tlaxcala
+29,Tlaxcala,35 a 39,26.2793459259832,Tlaxcala
+29,Tlaxcala,40 a 44,7.88801510197539,Tlaxcala
+29,Tlaxcala,45 a 49,1.30412274614766,Tlaxcala
+29,Tlaxcala,TGF,1.73266802879605,Tlaxcala
+30,Veracruz,15 a 19,45.1624411773819,Veracruz
+30,Veracruz,20 a 24,93.137876770238,Veracruz
+30,Veracruz,25 a 29,84.0615784376032,Veracruz
+30,Veracruz,30 a 34,57.6710280092336,Veracruz
+30,Veracruz,35 a 39,38.8551360145241,Veracruz
+30,Veracruz,40 a 44,8.59191193937346,Veracruz
+30,Veracruz,45 a 49,0,Veracruz
+30,Veracruz,TGF,1.63739986174177,Veracruz
+31,Yucatán,15 a 19,50.12062265397,Yucatán
+31,Yucatán,20 a 24,98.8190293188712,Yucatán
+31,Yucatán,25 a 29,73.1222014704083,Yucatán
+31,Yucatán,30 a 34,61.1191563698936,Yucatán
+31,Yucatán,35 a 39,32.7540692505887,Yucatán
+31,Yucatán,40 a 44,11.2267698926038,Yucatán
+31,Yucatán,45 a 49,1.0634234289294,Yucatán
+31,Yucatán,TGF,1.64112636192633,Yucatán
+32,Zacatecas,15 a 19,74.4451077530718,Zacatecas
+32,Zacatecas,20 a 24,119.296130274038,Zacatecas
+32,Zacatecas,25 a 29,109.374546822212,Zacatecas
+32,Zacatecas,30 a 34,99.8407615819719,Zacatecas
+32,Zacatecas,35 a 39,54.1853807438258,Zacatecas
+32,Zacatecas,40 a 44,9.5061555154623,Zacatecas
+32,Zacatecas,45 a 49,0,Zacatecas
+32,Zacatecas,TGF,2.33324041345291,Zacatecas

@@ -1,0 +1,793 @@
+cve_ent,nom_ent,anio,gpo_edad,planeado,no_planeado
+0,Nacional,2009,Total,66.6,33.4
+0,Nacional,2009,De 15 a 19 años,59.6,40.4
+0,Nacional,2009,De 20 a 24 años,67.4,32.6
+0,Nacional,2009,De 25 a 29 años,71.1,28.9
+0,Nacional,2009,De 30 a 34 años,71.0,29.0
+0,Nacional,2009,De 35 y más años,62.7,37.3
+1,Aguascalientes,2009,Total,59.5,40.5
+1,Aguascalientes,2009,De 15 a 19 años,59.0,41.0
+1,Aguascalientes,2009,De 20 a 24 años,57.0,43.0
+1,Aguascalientes,2009,De 25 a 29 años,69.3,30.7
+1,Aguascalientes,2009,De 30 a 34 años,57.4,42.6
+1,Aguascalientes,2009,De 35 y más años,56.6,43.4
+2,Baja California,2009,Total,68.7,31.3
+2,Baja California,2009,De 15 a 19 años,56.2,43.8
+2,Baja California,2009,De 20 a 24 años,59.9,40.1
+2,Baja California,2009,De 25 a 29 años,74.0,26.0
+2,Baja California,2009,De 30 a 34 años,100.0,0.0
+2,Baja California,2009,De 35 y más años,89.5,10.5
+3,Baja California Sur,2009,Total,66.4,33.6
+3,Baja California Sur,2009,De 15 a 19 años,56.5,43.5
+3,Baja California Sur,2009,De 20 a 24 años,62.5,37.5
+3,Baja California Sur,2009,De 25 a 29 años,74.0,26.0
+3,Baja California Sur,2009,De 30 a 34 años,70.2,29.8
+3,Baja California Sur,2009,De 35 y más años,73.9,26.1
+4,Campeche,2009,Total,63.0,37.0
+4,Campeche,2009,De 15 a 19 años,52.7,47.3
+4,Campeche,2009,De 20 a 24 años,62.2,37.8
+4,Campeche,2009,De 25 a 29 años,63.2,36.8
+4,Campeche,2009,De 30 a 34 años,68.9,31.1
+4,Campeche,2009,De 35 y más años,56.0,44.0
+5,Coahuila,2009,Total,75.7,24.3
+5,Coahuila,2009,De 15 a 19 años,71.6,28.4
+5,Coahuila,2009,De 20 a 24 años,73.3,26.7
+5,Coahuila,2009,De 25 a 29 años,64.3,35.7
+5,Coahuila,2009,De 30 a 34 años,86.8,13.2
+5,Coahuila,2009,De 35 y más años,100.0,0.0
+6,Colima,2009,Total,58.9,41.1
+6,Colima,2009,De 15 a 19 años,18.7,81.3
+6,Colima,2009,De 20 a 24 años,68.4,31.6
+6,Colima,2009,De 25 a 29 años,65.5,34.5
+6,Colima,2009,De 30 a 34 años,73.5,26.5
+6,Colima,2009,De 35 y más años,64.3,35.7
+7,Chiapas,2009,Total,73.7,26.3
+7,Chiapas,2009,De 15 a 19 años,71.0,29.0
+7,Chiapas,2009,De 20 a 24 años,84.7,15.3
+7,Chiapas,2009,De 25 a 29 años,72.5,27.5
+7,Chiapas,2009,De 30 a 34 años,50.7,49.3
+7,Chiapas,2009,De 35 y más años,63.1,36.9
+8,Chihuahua,2009,Total,67.4,32.6
+8,Chihuahua,2009,De 15 a 19 años,36.1,63.9
+8,Chihuahua,2009,De 20 a 24 años,64.8,35.2
+8,Chihuahua,2009,De 25 a 29 años,94.8,5.2
+8,Chihuahua,2009,De 30 a 34 años,61.1,38.9
+8,Chihuahua,2009,De 35 y más años,100.0,0.0
+9,Ciudad de México,2009,Total,56.8,43.2
+9,Ciudad de México,2009,De 15 a 19 años,34.8,65.2
+9,Ciudad de México,2009,De 20 a 24 años,60.8,39.2
+9,Ciudad de México,2009,De 25 a 29 años,56.7,43.3
+9,Ciudad de México,2009,De 30 a 34 años,63.6,36.4
+9,Ciudad de México,2009,De 35 y más años,74.4,25.6
+10,Durango,2009,Total,63.7,36.3
+10,Durango,2009,De 15 a 19 años,58.2,41.8
+10,Durango,2009,De 20 a 24 años,62.2,37.8
+10,Durango,2009,De 25 a 29 años,72.2,27.8
+10,Durango,2009,De 30 a 34 años,68.9,31.1
+10,Durango,2009,De 35 y más años,58.5,41.5
+11,Guanajuato,2009,Total,60.6,39.4
+11,Guanajuato,2009,De 15 a 19 años,49.8,50.2
+11,Guanajuato,2009,De 20 a 24 años,71.3,28.7
+11,Guanajuato,2009,De 25 a 29 años,68.8,31.2
+11,Guanajuato,2009,De 30 a 34 años,53.9,46.1
+11,Guanajuato,2009,De 35 y más años,45.0,55.0
+12,Guerrero,2009,Total,57.6,42.4
+12,Guerrero,2009,De 15 a 19 años,58.1,41.9
+12,Guerrero,2009,De 20 a 24 años,60.6,39.4
+12,Guerrero,2009,De 25 a 29 años,55.4,44.6
+12,Guerrero,2009,De 30 a 34 años,77.9,22.1
+12,Guerrero,2009,De 35 y más años,7.1,92.9
+13,Hidalgo,2009,Total,74.9,25.1
+13,Hidalgo,2009,De 15 a 19 años,46.6,53.4
+13,Hidalgo,2009,De 20 a 24 años,74.9,25.1
+13,Hidalgo,2009,De 25 a 29 años,94.7,5.3
+13,Hidalgo,2009,De 30 a 34 años,62.3,37.7
+13,Hidalgo,2009,De 35 y más años,100.0,0.0
+14,Jalisco,2009,Total,65.6,34.4
+14,Jalisco,2009,De 15 a 19 años,78.2,21.8
+14,Jalisco,2009,De 20 a 24 años,60.5,39.5
+14,Jalisco,2009,De 25 a 29 años,59.5,40.5
+14,Jalisco,2009,De 30 a 34 años,75.4,24.6
+14,Jalisco,2009,De 35 y más años,44.3,55.7
+15,México,2009,Total,74.6,25.4
+15,México,2009,De 15 a 19 años,72.5,27.5
+15,México,2009,De 20 a 24 años,76.2,23.8
+15,México,2009,De 25 a 29 años,84.6,15.4
+15,México,2009,De 30 a 34 años,73.7,26.3
+15,México,2009,De 35 y más años,59.7,40.3
+16,Michoacán,2009,Total,70.2,29.8
+16,Michoacán,2009,De 15 a 19 años,77.3,22.7
+16,Michoacán,2009,De 20 a 24 años,66.6,33.4
+16,Michoacán,2009,De 25 a 29 años,70.8,29.2
+16,Michoacán,2009,De 30 a 34 años,59.7,40.3
+16,Michoacán,2009,De 35 y más años,67.8,32.2
+17,Morelos,2009,Total,57.3,42.7
+17,Morelos,2009,De 15 a 19 años,58.2,41.8
+17,Morelos,2009,De 20 a 24 años,65.1,34.9
+17,Morelos,2009,De 25 a 29 años,63.1,36.9
+17,Morelos,2009,De 30 a 34 años,47.5,52.5
+17,Morelos,2009,De 35 y más años,16.6,83.4
+18,Nayarit,2009,Total,63.5,36.5
+18,Nayarit,2009,De 15 a 19 años,55.9,44.1
+18,Nayarit,2009,De 20 a 24 años,62.7,37.3
+18,Nayarit,2009,De 25 a 29 años,70.1,29.9
+18,Nayarit,2009,De 30 a 34 años,66.0,34.0
+18,Nayarit,2009,De 35 y más años,62.2,37.8
+19,Nuevo León,2009,Total,59.0,41.0
+19,Nuevo León,2009,De 15 a 19 años,60.1,39.9
+19,Nuevo León,2009,De 20 a 24 años,56.8,43.2
+19,Nuevo León,2009,De 25 a 29 años,60.5,39.5
+19,Nuevo León,2009,De 30 a 34 años,61.0,39.0
+19,Nuevo León,2009,De 35 y más años,53.8,46.2
+20,Oaxaca,2009,Total,78.9,21.1
+20,Oaxaca,2009,De 15 a 19 años,55.5,44.5
+20,Oaxaca,2009,De 20 a 24 años,84.5,15.5
+20,Oaxaca,2009,De 25 a 29 años,80.2,19.8
+20,Oaxaca,2009,De 30 a 34 años,82.5,17.5
+20,Oaxaca,2009,De 35 y más años,85.0,15.0
+21,Puebla,2009,Total,65.7,34.3
+21,Puebla,2009,De 15 a 19 años,48.5,51.5
+21,Puebla,2009,De 20 a 24 años,85.0,15.0
+21,Puebla,2009,De 25 a 29 años,71.4,28.6
+21,Puebla,2009,De 30 a 34 años,73.3,26.7
+21,Puebla,2009,De 35 y más años,21.5,78.5
+22,Querétaro,2009,Total,66.0,34.0
+22,Querétaro,2009,De 15 a 19 años,51.0,49.0
+22,Querétaro,2009,De 20 a 24 años,67.5,32.5
+22,Querétaro,2009,De 25 a 29 años,68.0,32.0
+22,Querétaro,2009,De 30 a 34 años,81.0,19.0
+22,Querétaro,2009,De 35 y más años,60.0,40.0
+23,Quintana Roo,2009,Total,54.0,46.0
+23,Quintana Roo,2009,De 15 a 19 años,56.6,43.4
+23,Quintana Roo,2009,De 20 a 24 años,50.3,49.7
+23,Quintana Roo,2009,De 25 a 29 años,51.0,49.0
+23,Quintana Roo,2009,De 30 a 34 años,63.0,37.0
+23,Quintana Roo,2009,De 35 y más años,55.1,44.9
+24,San Luis Potosí,2009,Total,70.5,29.5
+24,San Luis Potosí,2009,De 15 a 19 años,78.7,21.3
+24,San Luis Potosí,2009,De 20 a 24 años,74.1,25.9
+24,San Luis Potosí,2009,De 25 a 29 años,59.7,40.3
+24,San Luis Potosí,2009,De 30 a 34 años,67.3,32.7
+24,San Luis Potosí,2009,De 35 y más años,76.4,23.6
+25,Sinaloa,2009,Total,64.0,36.0
+25,Sinaloa,2009,De 15 a 19 años,60.3,39.7
+25,Sinaloa,2009,De 20 a 24 años,61.1,38.9
+25,Sinaloa,2009,De 25 a 29 años,57.9,42.1
+25,Sinaloa,2009,De 30 a 34 años,79.0,21.0
+25,Sinaloa,2009,De 35 y más años,77.6,22.4
+26,Sonora,2009,Total,50.0,50.0
+26,Sonora,2009,De 15 a 19 años,22.5,77.5
+26,Sonora,2009,De 20 a 24 años,60.8,39.2
+26,Sonora,2009,De 25 a 29 años,63.0,37.0
+26,Sonora,2009,De 30 a 34 años,53.4,46.6
+26,Sonora,2009,De 35 y más años,77.9,22.1
+27,Tabasco,2009,Total,70.1,29.9
+27,Tabasco,2009,De 15 a 19 años,68.4,31.6
+27,Tabasco,2009,De 20 a 24 años,64.5,35.5
+27,Tabasco,2009,De 25 a 29 años,69.4,30.6
+27,Tabasco,2009,De 30 a 34 años,65.0,35.0
+27,Tabasco,2009,De 35 y más años,100.0,0.0
+28,Tamaulipas,2009,Total,70.8,29.2
+28,Tamaulipas,2009,De 15 a 19 años,44.4,55.6
+28,Tamaulipas,2009,De 20 a 24 años,58.4,41.6
+28,Tamaulipas,2009,De 25 a 29 años,90.6,9.4
+28,Tamaulipas,2009,De 30 a 34 años,90.0,10.0
+28,Tamaulipas,2009,De 35 y más años,78.4,21.6
+29,Tlaxcala,2009,Total,69.1,30.9
+29,Tlaxcala,2009,De 15 a 19 años,60.4,39.6
+29,Tlaxcala,2009,De 20 a 24 años,76.0,24.0
+29,Tlaxcala,2009,De 25 a 29 años,61.5,38.5
+29,Tlaxcala,2009,De 30 a 34 años,81.5,18.5
+29,Tlaxcala,2009,De 35 y más años,72.9,27.1
+30,Veracruz,2009,Total,62.7,37.3
+30,Veracruz,2009,De 15 a 19 años,49.4,50.6
+30,Veracruz,2009,De 20 a 24 años,52.9,47.1
+30,Veracruz,2009,De 25 a 29 años,73.2,26.8
+30,Veracruz,2009,De 30 a 34 años,90.6,9.4
+30,Veracruz,2009,De 35 y más años,68.2,31.8
+31,Yucatán,2009,Total,71.4,28.6
+31,Yucatán,2009,De 15 a 19 años,76.6,23.4
+31,Yucatán,2009,De 20 a 24 años,51.6,48.4
+31,Yucatán,2009,De 25 a 29 años,81.8,18.2
+31,Yucatán,2009,De 30 a 34 años,87.4,12.6
+31,Yucatán,2009,De 35 y más años,43.9,56.1
+32,Zacatecas,2009,Total,74.1,25.9
+32,Zacatecas,2009,De 15 a 19 años,91.3,8.7
+32,Zacatecas,2009,De 20 a 24 años,64.2,35.8
+32,Zacatecas,2009,De 25 a 29 años,62.3,37.7
+32,Zacatecas,2009,De 30 a 34 años,86.1,13.9
+32,Zacatecas,2009,De 35 y más años,62.7,37.3
+0,Nacional,2014,Total,63.6,36.4
+0,Nacional,2014,De 15 a 19 años,51.5,48.5
+0,Nacional,2014,De 20 a 24 años,61.7,38.3
+0,Nacional,2014,De 25 a 29 años,68.3,31.7
+0,Nacional,2014,De 30 a 34 años,73.1,26.9
+0,Nacional,2014,De 35 y más años,68.8,31.2
+1,Aguascalientes,2014,Total,57.5,42.5
+1,Aguascalientes,2014,De 15 a 19 años,63.6,36.4
+1,Aguascalientes,2014,De 20 a 24 años,45.0,55.0
+1,Aguascalientes,2014,De 25 a 29 años,66.7,33.3
+1,Aguascalientes,2014,De 30 a 34 años,68.1,31.9
+1,Aguascalientes,2014,De 35 y más años,32.2,67.8
+2,Baja California,2014,Total,65.9,34.1
+2,Baja California,2014,De 15 a 19 años,54.9,45.1
+2,Baja California,2014,De 20 a 24 años,76.9,23.1
+2,Baja California,2014,De 25 a 29 años,60.7,39.3
+2,Baja California,2014,De 30 a 34 años,77.5,22.5
+2,Baja California,2014,De 35 y más años,48.0,52.0
+3,Baja California Sur,2014,Total,56.3,43.7
+3,Baja California Sur,2014,De 15 a 19 años,30.8,69.2
+3,Baja California Sur,2014,De 20 a 24 años,40.0,60.0
+3,Baja California Sur,2014,De 25 a 29 años,72.5,27.5
+3,Baja California Sur,2014,De 30 a 34 años,69.4,30.6
+3,Baja California Sur,2014,De 35 y más años,100.0,0.0
+4,Campeche,2014,Total,55.4,44.6
+4,Campeche,2014,De 15 a 19 años,43.0,57.0
+4,Campeche,2014,De 20 a 24 años,53.0,47.0
+4,Campeche,2014,De 25 a 29 años,79.6,20.4
+4,Campeche,2014,De 30 a 34 años,38.3,61.7
+4,Campeche,2014,De 35 y más años,68.7,31.3
+5,Coahuila,2014,Total,58.5,41.5
+5,Coahuila,2014,De 15 a 19 años,49.6,50.4
+5,Coahuila,2014,De 20 a 24 años,50.0,50.0
+5,Coahuila,2014,De 25 a 29 años,63.5,36.5
+5,Coahuila,2014,De 30 a 34 años,66.3,33.7
+5,Coahuila,2014,De 35 y más años,79.7,20.3
+6,Colima,2014,Total,71.3,28.7
+6,Colima,2014,De 15 a 19 años,69.2,30.8
+6,Colima,2014,De 20 a 24 años,74.0,26.0
+6,Colima,2014,De 25 a 29 años,75.2,24.8
+6,Colima,2014,De 30 a 34 años,64.4,35.6
+6,Colima,2014,De 35 y más años,67.8,32.2
+7,Chiapas,2014,Total,72.3,27.7
+7,Chiapas,2014,De 15 a 19 años,48.5,51.5
+7,Chiapas,2014,De 20 a 24 años,83.8,16.2
+7,Chiapas,2014,De 25 a 29 años,86.7,13.3
+7,Chiapas,2014,De 30 a 34 años,68.0,32.0
+7,Chiapas,2014,De 35 y más años,75.2,24.8
+8,Chihuahua,2014,Total,60.4,39.6
+8,Chihuahua,2014,De 15 a 19 años,34.2,65.8
+8,Chihuahua,2014,De 20 a 24 años,56.7,43.3
+8,Chihuahua,2014,De 25 a 29 años,72.8,27.2
+8,Chihuahua,2014,De 30 a 34 años,77.3,22.7
+8,Chihuahua,2014,De 35 y más años,73.3,26.7
+9,Ciudad de México,2014,Total,68.8,31.2
+9,Ciudad de México,2014,De 15 a 19 años,26.1,73.9
+9,Ciudad de México,2014,De 20 a 24 años,58.9,41.1
+9,Ciudad de México,2014,De 25 a 29 años,89.8,10.2
+9,Ciudad de México,2014,De 30 a 34 años,80.1,19.9
+9,Ciudad de México,2014,De 35 y más años,91.1,8.9
+10,Durango,2014,Total,65.6,34.4
+10,Durango,2014,De 15 a 19 años,42.8,57.2
+10,Durango,2014,De 20 a 24 años,64.0,36.0
+10,Durango,2014,De 25 a 29 años,77.6,22.4
+10,Durango,2014,De 30 a 34 años,91.6,8.4
+10,Durango,2014,De 35 y más años,79.2,20.8
+11,Guanajuato,2014,Total,63.7,36.3
+11,Guanajuato,2014,De 15 a 19 años,58.8,41.2
+11,Guanajuato,2014,De 20 a 24 años,62.8,37.2
+11,Guanajuato,2014,De 25 a 29 años,60.8,39.2
+11,Guanajuato,2014,De 30 a 34 años,88.6,11.4
+11,Guanajuato,2014,De 35 y más años,41.5,58.5
+12,Guerrero,2014,Total,69.3,30.7
+12,Guerrero,2014,De 15 a 19 años,62.8,37.2
+12,Guerrero,2014,De 20 a 24 años,70.4,29.6
+12,Guerrero,2014,De 25 a 29 años,67.3,32.7
+12,Guerrero,2014,De 30 a 34 años,78.1,21.9
+12,Guerrero,2014,De 35 y más años,75.0,25.0
+13,Hidalgo,2014,Total,63.5,36.5
+13,Hidalgo,2014,De 15 a 19 años,71.5,28.5
+13,Hidalgo,2014,De 20 a 24 años,61.8,38.2
+13,Hidalgo,2014,De 25 a 29 años,53.3,46.7
+13,Hidalgo,2014,De 30 a 34 años,62.4,37.6
+13,Hidalgo,2014,De 35 y más años,69.4,30.6
+14,Jalisco,2014,Total,71.4,28.6
+14,Jalisco,2014,De 15 a 19 años,41.3,58.7
+14,Jalisco,2014,De 20 a 24 años,80.1,19.9
+14,Jalisco,2014,De 25 a 29 años,77.1,22.9
+14,Jalisco,2014,De 30 a 34 años,89.0,11.0
+14,Jalisco,2014,De 35 y más años,86.2,13.8
+15,México,2014,Total,58.0,42.0
+15,México,2014,De 15 a 19 años,43.4,56.6
+15,México,2014,De 20 a 24 años,62.9,37.1
+15,México,2014,De 25 a 29 años,55.1,44.9
+15,México,2014,De 30 a 34 años,75.3,24.7
+15,México,2014,De 35 y más años,73.4,26.6
+16,Michoacán,2014,Total,68.2,31.8
+16,Michoacán,2014,De 15 a 19 años,72.3,27.7
+16,Michoacán,2014,De 20 a 24 años,50.6,49.4
+16,Michoacán,2014,De 25 a 29 años,82.2,17.8
+16,Michoacán,2014,De 30 a 34 años,81.7,18.3
+16,Michoacán,2014,De 35 y más años,66.9,33.1
+17,Morelos,2014,Total,66.0,34.0
+17,Morelos,2014,De 15 a 19 años,44.0,56.0
+17,Morelos,2014,De 20 a 24 años,67.5,32.5
+17,Morelos,2014,De 25 a 29 años,71.2,28.8
+17,Morelos,2014,De 30 a 34 años,67.3,32.7
+17,Morelos,2014,De 35 y más años,65.2,34.8
+18,Nayarit,2014,Total,59.4,40.6
+18,Nayarit,2014,De 15 a 19 años,67.1,32.9
+18,Nayarit,2014,De 20 a 24 años,42.4,57.6
+18,Nayarit,2014,De 25 a 29 años,75.2,24.8
+18,Nayarit,2014,De 30 a 34 años,61.5,38.5
+18,Nayarit,2014,De 35 y más años,69.2,30.8
+19,Nuevo León,2014,Total,67.3,32.7
+19,Nuevo León,2014,De 15 a 19 años,62.1,37.9
+19,Nuevo León,2014,De 20 a 24 años,65.3,34.7
+19,Nuevo León,2014,De 25 a 29 años,72.2,27.8
+19,Nuevo León,2014,De 30 a 34 años,60.0,40.0
+19,Nuevo León,2014,De 35 y más años,74.7,25.3
+20,Oaxaca,2014,Total,62.7,37.3
+20,Oaxaca,2014,De 15 a 19 años,38.9,61.1
+20,Oaxaca,2014,De 20 a 24 años,68.6,31.4
+20,Oaxaca,2014,De 25 a 29 años,68.8,31.2
+20,Oaxaca,2014,De 30 a 34 años,63.2,36.8
+20,Oaxaca,2014,De 35 y más años,77.8,22.2
+21,Puebla,2014,Total,55.0,45.0
+21,Puebla,2014,De 15 a 19 años,48.7,51.3
+21,Puebla,2014,De 20 a 24 años,51.3,48.7
+21,Puebla,2014,De 25 a 29 años,60.0,40.0
+21,Puebla,2014,De 30 a 34 años,73.2,26.8
+21,Puebla,2014,De 35 y más años,60.3,39.7
+22,Querétaro,2014,Total,59.9,40.1
+22,Querétaro,2014,De 15 a 19 años,43.3,56.7
+22,Querétaro,2014,De 20 a 24 años,75.6,24.4
+22,Querétaro,2014,De 25 a 29 años,64.3,35.7
+22,Querétaro,2014,De 30 a 34 años,55.8,44.2
+22,Querétaro,2014,De 35 y más años,44.2,55.8
+23,Quintana Roo,2014,Total,71.0,29.0
+23,Quintana Roo,2014,De 15 a 19 años,55.0,45.0
+23,Quintana Roo,2014,De 20 a 24 años,66.3,33.7
+23,Quintana Roo,2014,De 25 a 29 años,70.8,29.2
+23,Quintana Roo,2014,De 30 a 34 años,92.6,7.4
+23,Quintana Roo,2014,De 35 y más años,84.6,15.4
+24,San Luis Potosí,2014,Total,63.2,36.8
+24,San Luis Potosí,2014,De 15 a 19 años,57.3,42.7
+24,San Luis Potosí,2014,De 20 a 24 años,68.3,31.7
+24,San Luis Potosí,2014,De 25 a 29 años,73.0,27.0
+24,San Luis Potosí,2014,De 30 a 34 años,49.6,50.4
+24,San Luis Potosí,2014,De 35 y más años,65.6,34.4
+25,Sinaloa,2014,Total,64.1,35.9
+25,Sinaloa,2014,De 15 a 19 años,46.8,53.2
+25,Sinaloa,2014,De 20 a 24 años,57.2,42.8
+25,Sinaloa,2014,De 25 a 29 años,77.1,22.9
+25,Sinaloa,2014,De 30 a 34 años,78.2,21.8
+25,Sinaloa,2014,De 35 y más años,89.1,10.9
+26,Sonora,2014,Total,47.7,52.3
+26,Sonora,2014,De 15 a 19 años,29.8,70.2
+26,Sonora,2014,De 20 a 24 años,33.3,66.7
+26,Sonora,2014,De 25 a 29 años,62.3,37.7
+26,Sonora,2014,De 30 a 34 años,77.8,22.2
+26,Sonora,2014,De 35 y más años,39.9,60.1
+27,Tabasco,2014,Total,73.8,26.2
+27,Tabasco,2014,De 15 a 19 años,59.4,40.6
+27,Tabasco,2014,De 20 a 24 años,79.3,20.7
+27,Tabasco,2014,De 25 a 29 años,79.4,20.6
+27,Tabasco,2014,De 30 a 34 años,71.6,28.4
+27,Tabasco,2014,De 35 y más años,77.8,22.2
+28,Tamaulipas,2014,Total,66.6,33.4
+28,Tamaulipas,2014,De 15 a 19 años,62.1,37.9
+28,Tamaulipas,2014,De 20 a 24 años,61.1,38.9
+28,Tamaulipas,2014,De 25 a 29 años,51.6,48.4
+28,Tamaulipas,2014,De 30 a 34 años,84.6,15.4
+28,Tamaulipas,2014,De 35 y más años,67.9,32.1
+29,Tlaxcala,2014,Total,67.0,33.0
+29,Tlaxcala,2014,De 15 a 19 años,86.6,13.4
+29,Tlaxcala,2014,De 20 a 24 años,53.8,46.2
+29,Tlaxcala,2014,De 25 a 29 años,64.5,35.5
+29,Tlaxcala,2014,De 30 a 34 años,68.8,31.2
+29,Tlaxcala,2014,De 35 y más años,87.5,12.5
+30,Veracruz,2014,Total,55.9,44.1
+30,Veracruz,2014,De 15 a 19 años,63.6,36.4
+30,Veracruz,2014,De 20 a 24 años,42.9,57.1
+30,Veracruz,2014,De 25 a 29 años,59.5,40.5
+30,Veracruz,2014,De 30 a 34 años,67.3,32.7
+30,Veracruz,2014,De 35 y más años,40.8,59.2
+31,Yucatán,2014,Total,68.4,31.6
+31,Yucatán,2014,De 15 a 19 años,57.2,42.8
+31,Yucatán,2014,De 20 a 24 años,56.2,43.8
+31,Yucatán,2014,De 25 a 29 años,84.0,16.0
+31,Yucatán,2014,De 30 a 34 años,66.9,33.1
+31,Yucatán,2014,De 35 y más años,84.6,15.4
+32,Zacatecas,2014,Total,69.3,30.7
+32,Zacatecas,2014,De 15 a 19 años,53.0,47.0
+32,Zacatecas,2014,De 20 a 24 años,73.0,27.0
+32,Zacatecas,2014,De 25 a 29 años,78.9,21.1
+32,Zacatecas,2014,De 30 a 34 años,73.5,26.5
+32,Zacatecas,2014,De 35 y más años,58.7,41.3
+0,Nacional,2018,Total,63.7,35.6
+0,Nacional,2018,De 15 a 19 años,52.5,46.2
+0,Nacional,2018,De 20 a 24 años,64.9,34.5
+0,Nacional,2018,De 25 a 29 años,68.5,30.6
+0,Nacional,2018,De 30 a 34 años,67.2,32.8
+0,Nacional,2018,De 35 a 39 años,64.1,35.7
+1,Aguascalientes,2018,Total,59.7,37.2
+1,Aguascalientes,2018,De 15 a 19 años,55.7,44.3
+1,Aguascalientes,2018,De 20 a 24 años,46.4,46.6
+1,Aguascalientes,2018,De 25 a 29 años,66.5,33.5
+1,Aguascalientes,2018,De 30 a 34 años,69.8,30.2
+1,Aguascalientes,2018,De 35 a 39 años,70.9,21.7
+2,Baja California,2018,Total,69.3,29.6
+2,Baja California,2018,De 15 a 19 años,73.3,17.8
+2,Baja California,2018,De 20 a 24 años,62.1,37.9
+2,Baja California,2018,De 25 a 29 años,76.0,24.0
+2,Baja California,2018,De 30 a 34 años,57.6,42.4
+2,Baja California,2018,De 35 a 39 años,90.2,9.8
+3,Baja California Sur,2018,Total,61.6,38.4
+3,Baja California Sur,2018,De 15 a 19 años,44.3,55.7
+3,Baja California Sur,2018,De 20 a 24 años,56.8,43.2
+3,Baja California Sur,2018,De 25 a 29 años,73.5,26.5
+3,Baja California Sur,2018,De 30 a 34 años,53.0,47.0
+3,Baja California Sur,2018,De 35 a 39 años,80.9,19.1
+4,Campeche,2018,Total,56.6,42.3
+4,Campeche,2018,De 15 a 19 años,50.3,49.7
+4,Campeche,2018,De 20 a 24 años,59.9,40.1
+4,Campeche,2018,De 25 a 29 años,58.4,41.6
+4,Campeche,2018,De 30 a 34 años,55.7,44.3
+4,Campeche,2018,De 35 a 39 años,57.2,34.9
+5,Coahuila,2018,Total,71.0,29.0
+5,Coahuila,2018,De 15 a 19 años,53.7,46.3
+5,Coahuila,2018,De 20 a 24 años,74.2,25.8
+5,Coahuila,2018,De 25 a 29 años,88.9,11.1
+5,Coahuila,2018,De 30 a 34 años,61.0,39.0
+5,Coahuila,2018,De 35 a 39 años,78.2,21.8
+6,Colima,2018,Total,66.1,33.9
+6,Colima,2018,De 15 a 19 años,77.2,22.8
+6,Colima,2018,De 20 a 24 años,60.3,39.7
+6,Colima,2018,De 25 a 29 años,55.0,45.0
+6,Colima,2018,De 30 a 34 años,73.2,26.8
+6,Colima,2018,De 35 a 39 años,63.5,36.5
+7,Chiapas,2018,Total,67.8,32.2
+7,Chiapas,2018,De 15 a 19 años,75.0,25.0
+7,Chiapas,2018,De 20 a 24 años,54.4,45.6
+7,Chiapas,2018,De 25 a 29 años,76.5,23.5
+7,Chiapas,2018,De 30 a 34 años,81.1,18.9
+7,Chiapas,2018,De 35 a 39 años,62.4,37.6
+8,Chihuahua,2018,Total,71.2,28.1
+8,Chihuahua,2018,De 15 a 19 años,63.5,36.5
+8,Chihuahua,2018,De 20 a 24 años,51.8,45.9
+8,Chihuahua,2018,De 25 a 29 años,84.8,15.2
+8,Chihuahua,2018,De 30 a 34 años,84.7,15.3
+8,Chihuahua,2018,De 35 a 39 años,88.2,11.8
+9,Ciudad de México,2018,Total,64.0,36.0
+9,Ciudad de México,2018,De 15 a 19 años,43.6,56.4
+9,Ciudad de México,2018,De 20 a 24 años,57.3,42.7
+9,Ciudad de México,2018,De 25 a 29 años,76.3,23.7
+9,Ciudad de México,2018,De 30 a 34 años,59.9,40.1
+9,Ciudad de México,2018,De 35 a 39 años,67.3,32.7
+10,Durango,2018,Total,65.1,33.3
+10,Durango,2018,De 15 a 19 años,55.9,44.1
+10,Durango,2018,De 20 a 24 años,71.9,28.1
+10,Durango,2018,De 25 a 29 años,60.7,30.4
+10,Durango,2018,De 30 a 34 años,76.9,23.1
+10,Durango,2018,De 35 a 39 años,57.0,43.0
+11,Guanajuato,2018,Total,63.0,37.0
+11,Guanajuato,2018,De 15 a 19 años,58.5,41.5
+11,Guanajuato,2018,De 20 a 24 años,70.6,29.4
+11,Guanajuato,2018,De 25 a 29 años,73.1,26.9
+11,Guanajuato,2018,De 30 a 34 años,50.1,49.9
+11,Guanajuato,2018,De 35 a 39 años,57.4,42.6
+12,Guerrero,2018,Total,61.9,38.1
+12,Guerrero,2018,De 15 a 19 años,65.0,35.0
+12,Guerrero,2018,De 20 a 24 años,57.6,42.4
+12,Guerrero,2018,De 25 a 29 años,71.8,28.2
+12,Guerrero,2018,De 30 a 34 años,63.3,36.7
+12,Guerrero,2018,De 35 a 39 años,26.7,73.3
+13,Hidalgo,2018,Total,65.5,34.5
+13,Hidalgo,2018,De 15 a 19 años,42.1,57.9
+13,Hidalgo,2018,De 20 a 24 años,56.1,43.9
+13,Hidalgo,2018,De 25 a 29 años,73.4,26.6
+13,Hidalgo,2018,De 30 a 34 años,82.4,17.6
+13,Hidalgo,2018,De 35 a 39 años,100.0,0.0
+14,Jalisco,2018,Total,62.1,36.9
+14,Jalisco,2018,De 15 a 19 años,55.1,44.9
+14,Jalisco,2018,De 20 a 24 años,55.0,41.2
+14,Jalisco,2018,De 25 a 29 años,68.8,31.2
+14,Jalisco,2018,De 30 a 34 años,73.2,26.8
+14,Jalisco,2018,De 35 a 39 años,68.4,31.6
+15,México,2018,Total,63.6,33.9
+15,México,2018,De 15 a 19 años,37.3,54.8
+15,México,2018,De 20 a 24 años,82.5,17.5
+15,México,2018,De 25 a 29 años,59.4,37.1
+15,México,2018,De 30 a 34 años,52.0,48.0
+15,México,2018,De 35 a 39 años,77.5,22.5
+16,Michoacán,2018,Total,60.5,39.5
+16,Michoacán,2018,De 15 a 19 años,66.4,33.6
+16,Michoacán,2018,De 20 a 24 años,65.8,34.2
+16,Michoacán,2018,De 25 a 29 años,48.7,51.3
+16,Michoacán,2018,De 30 a 34 años,59.6,40.4
+16,Michoacán,2018,De 35 a 39 años,54.5,45.5
+17,Morelos,2018,Total,57.1,40.4
+17,Morelos,2018,De 15 a 19 años,12.5,87.5
+17,Morelos,2018,De 20 a 24 años,84.1,15.9
+17,Morelos,2018,De 25 a 29 años,58.8,33.2
+17,Morelos,2018,De 30 a 34 años,71.2,28.8
+17,Morelos,2018,De 35 a 39 años,73.7,26.3
+18,Nayarit,2018,Total,57.8,41.1
+18,Nayarit,2018,De 15 a 19 años,23.9,76.1
+18,Nayarit,2018,De 20 a 24 años,60.7,34.1
+18,Nayarit,2018,De 25 a 29 años,80.6,19.4
+18,Nayarit,2018,De 30 a 34 años,61.6,38.4
+18,Nayarit,2018,De 35 a 39 años,51.3,48.7
+19,Nuevo León,2018,Total,66.2,33.8
+19,Nuevo León,2018,De 15 a 19 años,63.4,36.6
+19,Nuevo León,2018,De 20 a 24 años,53.5,46.5
+19,Nuevo León,2018,De 25 a 29 años,87.1,12.9
+19,Nuevo León,2018,De 30 a 34 años,72.0,28.0
+19,Nuevo León,2018,De 35 a 39 años,57.9,42.1
+20,Oaxaca,2018,Total,67.2,32.8
+20,Oaxaca,2018,De 15 a 19 años,73.0,27.0
+20,Oaxaca,2018,De 20 a 24 años,63.1,36.9
+20,Oaxaca,2018,De 25 a 29 años,61.5,38.5
+20,Oaxaca,2018,De 30 a 34 años,81.3,18.7
+20,Oaxaca,2018,De 35 a 39 años,68.3,31.7
+21,Puebla,2018,Total,56.2,42.8
+21,Puebla,2018,De 15 a 19 años,24.2,70.2
+21,Puebla,2018,De 20 a 24 años,70.3,29.7
+21,Puebla,2018,De 25 a 29 años,64.6,35.4
+21,Puebla,2018,De 30 a 34 años,53.0,47.0
+21,Puebla,2018,De 35 a 39 años,42.2,57.8
+22,Querétaro,2018,Total,70.4,29.6
+22,Querétaro,2018,De 15 a 19 años,55.8,44.2
+22,Querétaro,2018,De 20 a 24 años,72.4,27.6
+22,Querétaro,2018,De 25 a 29 años,76.7,23.3
+22,Querétaro,2018,De 30 a 34 años,82.0,18.0
+22,Querétaro,2018,De 35 a 39 años,66.3,33.7
+23,Quintana Roo,2018,Total,57.5,42.5
+23,Quintana Roo,2018,De 15 a 19 años,43.8,56.2
+23,Quintana Roo,2018,De 20 a 24 años,58.2,41.8
+23,Quintana Roo,2018,De 25 a 29 años,63.0,37.0
+23,Quintana Roo,2018,De 30 a 34 años,71.9,28.1
+23,Quintana Roo,2018,De 35 a 39 años,44.1,55.9
+24,San Luis Potosí,2018,Total,75.0,25.0
+24,San Luis Potosí,2018,De 15 a 19 años,59.8,40.2
+24,San Luis Potosí,2018,De 20 a 24 años,62.2,37.8
+24,San Luis Potosí,2018,De 25 a 29 años,86.4,13.6
+24,San Luis Potosí,2018,De 30 a 34 años,86.8,13.2
+24,San Luis Potosí,2018,De 35 a 39 años,73.4,26.6
+25,Sinaloa,2018,Total,70.0,30.0
+25,Sinaloa,2018,De 15 a 19 años,59.2,40.8
+25,Sinaloa,2018,De 20 a 24 años,61.9,38.1
+25,Sinaloa,2018,De 25 a 29 años,88.7,11.3
+25,Sinaloa,2018,De 30 a 34 años,81.8,18.2
+25,Sinaloa,2018,De 35 a 39 años,57.0,43.0
+26,Sonora,2018,Total,67.3,32.7
+26,Sonora,2018,De 15 a 19 años,53.4,46.6
+26,Sonora,2018,De 20 a 24 años,58.9,41.1
+26,Sonora,2018,De 25 a 29 años,69.7,30.3
+26,Sonora,2018,De 30 a 34 años,100.0,0.0
+26,Sonora,2018,De 35 a 39 años,62.5,37.5
+27,Tabasco,2018,Total,55.7,44.3
+27,Tabasco,2018,De 15 a 19 años,49.4,50.6
+27,Tabasco,2018,De 20 a 24 años,57.6,42.4
+27,Tabasco,2018,De 25 a 29 años,58.0,42.0
+27,Tabasco,2018,De 30 a 34 años,55.1,44.9
+27,Tabasco,2018,De 35 a 39 años,55.2,44.8
+28,Tamaulipas,2018,Total,51.0,46.5
+28,Tamaulipas,2018,De 15 a 19 años,43.6,56.4
+28,Tamaulipas,2018,De 20 a 24 años,53.4,43.2
+28,Tamaulipas,2018,De 25 a 29 años,44.1,50.5
+28,Tamaulipas,2018,De 30 a 34 años,52.8,47.2
+28,Tamaulipas,2018,De 35 a 39 años,77.1,22.9
+29,Tlaxcala,2018,Total,65.7,34.3
+29,Tlaxcala,2018,De 15 a 19 años,56.8,43.2
+29,Tlaxcala,2018,De 20 a 24 años,71.3,28.7
+29,Tlaxcala,2018,De 25 a 29 años,73.3,26.7
+29,Tlaxcala,2018,De 30 a 34 años,39.4,60.6
+29,Tlaxcala,2018,De 35 a 39 años,65.1,34.9
+30,Veracruz,2018,Total,59.8,40.2
+30,Veracruz,2018,De 15 a 19 años,40.2,59.8
+30,Veracruz,2018,De 20 a 24 años,73.0,27.0
+30,Veracruz,2018,De 25 a 29 años,59.9,40.1
+30,Veracruz,2018,De 30 a 34 años,79.1,20.9
+30,Veracruz,2018,De 35 a 39 años,48.8,51.2
+31,Yucatán,2018,Total,64.9,35.1
+31,Yucatán,2018,De 15 a 19 años,47.6,52.4
+31,Yucatán,2018,De 20 a 24 años,85.6,14.4
+31,Yucatán,2018,De 25 a 29 años,63.7,36.3
+31,Yucatán,2018,De 30 a 34 años,52.1,47.9
+31,Yucatán,2018,De 35 a 39 años,66.5,33.5
+32,Zacatecas,2018,Total,63.6,36.4
+32,Zacatecas,2018,De 15 a 19 años,69.8,30.2
+32,Zacatecas,2018,De 20 a 24 años,62.4,37.6
+32,Zacatecas,2018,De 25 a 29 años,63.1,36.9
+32,Zacatecas,2018,De 30 a 34 años,69.3,30.7
+32,Zacatecas,2018,De 35 a 39 años,34.8,65.2
+0,Nacional,2023,Total,68.9,31.1
+0,Nacional,2023,De 15 a 19 años,59.2,40.8
+0,Nacional,2023,De 20 a 24 años,61.6,38.4
+0,Nacional,2023,De 25 a 29 años,73.1,26.9
+0,Nacional,2023,De 30 a 34 años,78.9,21.1
+0,Nacional,2023,De 35 a 39 años,68.9,31.1
+1,Aguascalientes,2023,Total,71.9,28.1
+1,Aguascalientes,2023,De 15 a 19 años,67.7,32.3
+1,Aguascalientes,2023,De 20 a 24 años,60.4,39.6
+1,Aguascalientes,2023,De 25 a 29 años,70.5,29.5
+1,Aguascalientes,2023,De 30 a 34 años,92.9,7.1
+1,Aguascalientes,2023,De 35 a 39 años,100.0,0.0
+2,Baja California,2023,Total,84.7,15.3
+2,Baja California,2023,De 15 a 19 años,42.9,57.1
+2,Baja California,2023,De 20 a 24 años,76.6,23.4
+2,Baja California,2023,De 25 a 29 años,83.5,16.5
+2,Baja California,2023,De 30 a 34 años,94.7,5.3
+2,Baja California,2023,De 35 a 39 años,100.0,0.0
+3,Baja California Sur,2023,Total,64.3,35.7
+3,Baja California Sur,2023,De 15 a 19 años,63.9,36.1
+3,Baja California Sur,2023,De 20 a 24 años,47.0,53.0
+3,Baja California Sur,2023,De 25 a 29 años,60.9,39.1
+3,Baja California Sur,2023,De 30 a 34 años,92.5,7.5
+3,Baja California Sur,2023,De 35 a 39 años,66.1,33.9
+4,Campeche,2023,Total,56.5,43.5
+4,Campeche,2023,De 15 a 19 años,0.0,100.0
+4,Campeche,2023,De 20 a 24 años,66.7,33.3
+4,Campeche,2023,De 25 a 29 años,48.6,51.4
+4,Campeche,2023,De 30 a 34 años,44.9,55.1
+4,Campeche,2023,De 35 a 39 años,86.6,13.4
+5,Coahuila,2023,Total,65.8,34.2
+5,Coahuila,2023,De 15 a 19 años,39.3,60.7
+5,Coahuila,2023,De 20 a 24 años,53.6,46.4
+5,Coahuila,2023,De 25 a 29 años,65.6,34.4
+5,Coahuila,2023,De 30 a 34 años,86.1,13.9
+5,Coahuila,2023,De 35 a 39 años,88.2,11.8
+6,Colima,2023,Total,57.3,42.7
+6,Colima,2023,De 15 a 19 años,31.5,68.5
+6,Colima,2023,De 20 a 24 años,43.6,56.4
+6,Colima,2023,De 25 a 29 años,78.4,21.6
+6,Colima,2023,De 30 a 34 años,62.4,37.6
+6,Colima,2023,De 35 a 39 años,0.0,100.0
+7,Chiapas,2023,Total,74.8,25.2
+7,Chiapas,2023,De 15 a 19 años,84.6,15.4
+7,Chiapas,2023,De 20 a 24 años,65.4,34.6
+7,Chiapas,2023,De 25 a 29 años,66.4,33.6
+7,Chiapas,2023,De 30 a 34 años,82.6,17.4
+7,Chiapas,2023,De 35 a 39 años,78.8,21.2
+8,Chihuahua,2023,Total,56.0,44.0
+8,Chihuahua,2023,De 15 a 19 años,0.0,100.0
+8,Chihuahua,2023,De 20 a 24 años,30.8,69.2
+8,Chihuahua,2023,De 25 a 29 años,69.3,30.7
+8,Chihuahua,2023,De 30 a 34 años,87.1,12.9
+8,Chihuahua,2023,De 35 a 39 años,59.5,40.5
+9,Ciudad de México,2023,Total,52.5,47.5
+9,Ciudad de México,2023,De 15 a 19 años,41.8,58.2
+9,Ciudad de México,2023,De 20 a 24 años,53.2,46.8
+9,Ciudad de México,2023,De 25 a 29 años,58.5,41.5
+9,Ciudad de México,2023,De 30 a 34 años,73.1,26.9
+9,Ciudad de México,2023,De 35 a 39 años,38.9,61.1
+10,Durango,2023,Total,73.3,26.7
+10,Durango,2023,De 15 a 19 años,91.7,8.3
+10,Durango,2023,De 20 a 24 años,67.7,32.3
+10,Durango,2023,De 25 a 29 años,87.5,12.5
+10,Durango,2023,De 30 a 34 años,69.3,30.7
+10,Durango,2023,De 35 a 39 años,46.4,53.6
+11,Guanajuato,2023,Total,70.3,29.7
+11,Guanajuato,2023,De 15 a 19 años,72.7,27.3
+11,Guanajuato,2023,De 20 a 24 años,67.0,33.0
+11,Guanajuato,2023,De 25 a 29 años,71.1,28.9
+11,Guanajuato,2023,De 30 a 34 años,69.1,30.9
+11,Guanajuato,2023,De 35 a 39 años,80.2,19.8
+12,Guerrero,2023,Total,76.0,24.0
+12,Guerrero,2023,De 15 a 19 años,71.9,28.1
+12,Guerrero,2023,De 20 a 24 años,65.1,34.9
+12,Guerrero,2023,De 25 a 29 años,76.8,23.2
+12,Guerrero,2023,De 30 a 34 años,84.1,15.9
+12,Guerrero,2023,De 35 a 39 años,83.1,16.9
+13,Hidalgo,2023,Total,77.1,22.9
+13,Hidalgo,2023,De 15 a 19 años,0.0,100.0
+13,Hidalgo,2023,De 20 a 24 años,76.9,23.1
+13,Hidalgo,2023,De 25 a 29 años,75.3,24.7
+13,Hidalgo,2023,De 30 a 34 años,84.7,15.3
+13,Hidalgo,2023,De 35 a 39 años,76.1,23.9
+14,Jalisco,2023,Total,74.1,25.9
+14,Jalisco,2023,De 15 a 19 años,52.9,47.1
+14,Jalisco,2023,De 20 a 24 años,66.7,33.3
+14,Jalisco,2023,De 25 a 29 años,79.2,20.8
+14,Jalisco,2023,De 30 a 34 años,94.5,5.5
+14,Jalisco,2023,De 35 a 39 años,51.1,48.9
+15,México,2023,Total,75.5,24.5
+15,México,2023,De 15 a 19 años,84.2,15.8
+15,México,2023,De 20 a 24 años,46.0,54.0
+15,México,2023,De 25 a 29 años,64.8,35.2
+15,México,2023,De 30 a 34 años,100.0,0.0
+15,México,2023,De 35 a 39 años,84.0,16.0
+16,Michoacán,2023,Total,66.6,33.4
+16,Michoacán,2023,De 15 a 19 años,42.2,57.8
+16,Michoacán,2023,De 20 a 24 años,71.9,28.1
+16,Michoacán,2023,De 25 a 29 años,79.1,20.9
+16,Michoacán,2023,De 30 a 34 años,83.1,16.9
+16,Michoacán,2023,De 35 a 39 años,56.0,44.0
+17,Morelos,2023,Total,76.6,23.4
+17,Morelos,2023,De 15 a 19 años,55.1,44.9
+17,Morelos,2023,De 20 a 24 años,78.0,22.0
+17,Morelos,2023,De 25 a 29 años,91.6,8.4
+17,Morelos,2023,De 30 a 34 años,100.0,0.0
+17,Morelos,2023,De 35 a 39 años,52.3,47.7
+18,Nayarit,2023,Total,62.1,37.9
+18,Nayarit,2023,De 15 a 19 años,32.7,67.3
+18,Nayarit,2023,De 20 a 24 años,55.6,44.4
+18,Nayarit,2023,De 25 a 29 años,80.9,19.1
+18,Nayarit,2023,De 30 a 34 años,57.7,42.3
+18,Nayarit,2023,De 35 a 39 años,50.8,49.2
+19,Nuevo León,2023,Total,59.6,40.4
+19,Nuevo León,2023,De 15 a 19 años,23.1,76.9
+19,Nuevo León,2023,De 20 a 24 años,66.3,33.7
+19,Nuevo León,2023,De 25 a 29 años,68.7,31.3
+19,Nuevo León,2023,De 30 a 34 años,42.0,58.0
+19,Nuevo León,2023,De 35 a 39 años,100.0,0.0
+20,Oaxaca,2023,Total,71.5,28.5
+20,Oaxaca,2023,De 15 a 19 años,0.0,100.0
+20,Oaxaca,2023,De 20 a 24 años,84.1,15.9
+20,Oaxaca,2023,De 25 a 29 años,84.4,15.6
+20,Oaxaca,2023,De 30 a 34 años,74.1,25.9
+20,Oaxaca,2023,De 35 a 39 años,52.2,47.8
+21,Puebla,2023,Total,62.4,37.6
+21,Puebla,2023,De 15 a 19 años,73.9,26.1
+21,Puebla,2023,De 20 a 24 años,65.4,34.6
+21,Puebla,2023,De 25 a 29 años,56.0,44.0
+21,Puebla,2023,De 30 a 34 años,62.8,37.2
+21,Puebla,2023,De 35 a 39 años,59.3,40.7
+22,Querétaro,2023,Total,66.7,33.3
+22,Querétaro,2023,De 15 a 19 años,46.4,53.6
+22,Querétaro,2023,De 20 a 24 años,49.0,51.0
+22,Querétaro,2023,De 25 a 29 años,75.7,24.3
+22,Querétaro,2023,De 30 a 34 años,91.8,8.2
+22,Querétaro,2023,De 35 a 39 años,61.0,39.0
+23,Quintana Roo,2023,Total,61.6,38.4
+23,Quintana Roo,2023,De 15 a 19 años,51.4,48.6
+23,Quintana Roo,2023,De 20 a 24 años,72.3,27.7
+23,Quintana Roo,2023,De 25 a 29 años,69.1,30.9
+23,Quintana Roo,2023,De 30 a 34 años,38.5,61.5
+23,Quintana Roo,2023,De 35 a 39 años,100.0,0.0
+24,San Luis Potosí,2023,Total,72.3,27.7
+24,San Luis Potosí,2023,De 15 a 19 años,52.2,47.8
+24,San Luis Potosí,2023,De 20 a 24 años,69.0,31.0
+24,San Luis Potosí,2023,De 25 a 29 años,89.3,10.7
+24,San Luis Potosí,2023,De 30 a 34 años,76.3,23.7
+24,San Luis Potosí,2023,De 35 a 39 años,57.5,42.5
+25,Sinaloa,2023,Total,59.5,40.5
+25,Sinaloa,2023,De 15 a 19 años,37.1,62.9
+25,Sinaloa,2023,De 20 a 24 años,51.3,48.7
+25,Sinaloa,2023,De 25 a 29 años,70.9,29.1
+25,Sinaloa,2023,De 30 a 34 años,65.6,34.4
+25,Sinaloa,2023,De 35 a 39 años,78.8,21.2
+26,Sonora,2023,Total,61.0,39.0
+26,Sonora,2023,De 15 a 19 años,72.4,27.6
+26,Sonora,2023,De 20 a 24 años,35.7,64.3
+26,Sonora,2023,De 25 a 29 años,64.2,35.8
+26,Sonora,2023,De 30 a 34 años,89.2,10.8
+26,Sonora,2023,De 35 a 39 años,71.2,28.8
+27,Tabasco,2023,Total,62.6,37.4
+27,Tabasco,2023,De 15 a 19 años,61.2,38.8
+27,Tabasco,2023,De 20 a 24 años,46.3,53.7
+27,Tabasco,2023,De 25 a 29 años,85.4,14.6
+27,Tabasco,2023,De 30 a 34 años,54.7,45.3
+27,Tabasco,2023,De 35 a 39 años,66.6,33.4
+28,Tamaulipas,2023,Total,64.5,35.5
+28,Tamaulipas,2023,De 15 a 19 años,63.5,36.5
+28,Tamaulipas,2023,De 20 a 24 años,58.0,42.0
+28,Tamaulipas,2023,De 25 a 29 años,72.6,27.4
+28,Tamaulipas,2023,De 30 a 34 años,71.6,28.4
+28,Tamaulipas,2023,De 35 a 39 años,51.8,48.2
+29,Tlaxcala,2023,Total,69.7,30.3
+29,Tlaxcala,2023,De 15 a 19 años,50.1,49.9
+29,Tlaxcala,2023,De 20 a 24 años,42.1,57.9
+29,Tlaxcala,2023,De 25 a 29 años,93.0,7.0
+29,Tlaxcala,2023,De 30 a 34 años,81.4,18.6
+29,Tlaxcala,2023,De 35 a 39 años,55.7,44.3
+30,Veracruz,2023,Total,78.9,21.1
+30,Veracruz,2023,De 15 a 19 años,74.1,25.9
+30,Veracruz,2023,De 20 a 24 años,76.5,23.5
+30,Veracruz,2023,De 25 a 29 años,83.6,16.4
+30,Veracruz,2023,De 30 a 34 años,90.3,9.7
+30,Veracruz,2023,De 35 a 39 años,49.9,50.1
+31,Yucatán,2023,Total,64.4,35.6
+31,Yucatán,2023,De 15 a 19 años,55.7,44.3
+31,Yucatán,2023,De 20 a 24 años,51.5,48.5
+31,Yucatán,2023,De 25 a 29 años,75.4,24.6
+31,Yucatán,2023,De 30 a 34 años,84.1,15.9
+31,Yucatán,2023,De 35 a 39 años,42.0,58.0
+32,Zacatecas,2023,Total,67.2,32.8
+32,Zacatecas,2023,De 15 a 19 años,60.6,39.4
+32,Zacatecas,2023,De 20 a 24 años,38.3,61.7
+32,Zacatecas,2023,De 25 a 29 años,74.8,25.2
+32,Zacatecas,2023,De 30 a 34 años,72.6,27.4
+32,Zacatecas,2023,De 35 a 39 años,100.0,0.0
