@@ -29,7 +29,7 @@ El tablero cuenta con navegación lateral desplegable organizada en 5 secciones:
 .
 ├── app/
 │   ├── app.py                                           # Aplicación principal de Streamlit
-│   └── generar_dashboard.ipynb                          # Notebook generador de la app
+│   └── app.ipynb                                        # Notebook generador de la app
 ├── data/                                                # Bases de datos en formato CSV
 ├── AnalisisDemograficoyEstadisticosdelaSaludSexual.ipynb # Notebook de análisis exploratorio
 ├── requirements.txt                                     # Dependencias del proyecto
