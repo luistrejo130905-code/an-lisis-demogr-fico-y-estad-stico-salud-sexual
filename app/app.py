@@ -370,7 +370,7 @@ SECCIONES = [
     "Panorama Territorial",
     "Fecundidad en Menores",
     "Anticoncepción y Planeación",
-    "Pronóstico (2026–2030)"
+    "Pronóstico"
 ]
 
 if "seccion" not in st.session_state:
@@ -397,7 +397,7 @@ st.markdown(f"<span class='ventriloc-tag'>{seccion}</span>", unsafe_allow_html=T
 # 1. INICIO Y CONTEXTO
 # ==============================================================================
 if seccion == "Inicio y Contexto":
-    st.markdown("<h1 class='hero-headline'>Salud Sexual y Reproductiva<br>en México (1990–2030)</h1>", unsafe_allow_html=True)
+    st.markdown("<h1 class='hero-headline'>Salud Sexual y Reproductiva<br>en México</h1>", unsafe_allow_html=True)
     st.markdown(
         "<p class='hero-subtext'>Observatorio demográfico y estadístico sobre fecundidad adolescente, "
         "brechas territoriales, acceso a métodos anticonceptivos y proyecciones hacia 2030.</p>",
@@ -914,7 +914,7 @@ elif seccion == "Anticoncepción y Planeación":
 # ==============================================================================
 # 5. PRONÓSTICO (2026 - 2030)
 # ==============================================================================
-elif seccion == "Pronóstico (2026–2030)":
+elif seccion == "Pronóstico":
     titulo_grafica(
         "Pronóstico de Fecundidad en Menores de 12 a 14 años (2026–2030)",
         "Validación con datos reales (2023–2025) y proyección estadística hacia 2030",
